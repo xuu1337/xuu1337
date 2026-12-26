@@ -1,16 +1,13 @@
-## Hi there 👋
+# 你好，我是 xuu1337
 
-<!--
-**xuu1337/xuu1337** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 我是谁
 
-Here are some ideas to get you started:
+我是一名正在学习开源软件开发的大学生。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 正在学什么
+
+我正在学习《开源软件开发与实践》，练习使用 GitHub 查看项目代码、许可证和社区讨论。
+
+## 本课程目标
+
+我希望能读懂一个开源项目的 README 和许可证，并尝试从报告问题或改进文档开始参与开源。
